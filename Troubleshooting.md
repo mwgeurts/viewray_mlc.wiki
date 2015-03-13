@@ -41,7 +41,7 @@ If the application cannot find the reference data, the `dicominfo` function will
 
 ```
 Error using dicominfo>getFileDetails (line 394)
-File "AP_27P3X27P3_PlaneDose_Vertical_Isocenter.dcm" not found.
+File "AP-10_PlaneDose_Vertical_Point1.dcm" not found.
 ```
 
 ## Application Log
