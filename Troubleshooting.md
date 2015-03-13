@@ -5,6 +5,7 @@ The following content provides information to help users troubleshoot issues wit
 * [Submodule Does Not Exist](#submodule-does-not-exist)
 * [Toolbox Cannot be Found](#toolbox-cannot-be-found)
 * [Undefined Function 'corr'](#undefined-function-corr)
+* [Error Using dicominfo](#error-using-dicominfo)
 * [Application Log](#application-log)
 
 ## Submodule Does Not Exist
@@ -19,7 +20,7 @@ update to fetch all submodules
 
 ## Toolbox Cannot be Found
 
-This application requires several MATLAB Toolboxes (see [[Software Compatibility]] for a list of all required Toolboxes) and will throw an error similar to the following if not found.  To resolve this error, the prerequisite toolboxes must be installed.
+This application requires several MATLAB Toolboxes (see [[Software Compatibility]] for a list of all required Toolboxes) and will throw an error similar to the following if not found.  To resolve this error, the prerequisite toolboxes must be installed and the application restarted.
 
 ```
 The Statistics and Machine Learning Toolbox cannot be found and is 
@@ -28,10 +29,19 @@ required by this function.
 
 ## Undefined Function 'corr'
 
-In prior versions of this application, if the Statistics Toolbox was not installed, the application would fail when loading data with the following error.  To resolve this error, the Statistics Toolbox must be installed.
+In prior versions of this application, if the Statistics Toolbox was not installed, the application would fail when loading data with the following error.  To resolve this error, the Statistics Toolbox must be installed and the application restarted.
 
 ```
 Undefined function 'corr' for input arguments of type 'double'.
+```
+
+## Error Using dicominfo
+
+If the application cannot find the reference data, the `dicominfo` function will fail an error similar to the following.  To resolve this error, copy the referenced file into the reference folder and restart the application.
+
+```
+Error using dicominfo>getFileDetails (line 394)
+File "AP_27P3X27P3_PlaneDose_Vertical_Isocenter.dcm" not found.
 ```
 
 ## Application Log
