@@ -12,7 +12,9 @@ The following content provides information to help users troubleshoot issues wit
 This application uses git submodules during execution.  If a submodule is not present, the application will throw an error similar to the following.  This commonly occurs if the application was installed by downloading the git archive or executing `git clone` without the `--recursive` flag.  To resolve this issue, reinstall the application according to the [[Installation and Use]] instructions.
 
 ```
-The CalcGamma submodule does not exist in the search path. Use  git clone --recursive or git submodule init followed by git submodule update to fetch all submodules
+The CalcGamma submodule does not exist in the search path. Use  git 
+clone --recursive or git submodule init followed by git submodule 
+update to fetch all submodules
 ```
 
 ## Toolbox Cannot be Found
@@ -20,8 +22,8 @@ The CalcGamma submodule does not exist in the search path. Use  git clone --recu
 This application requires several MATLAB Toolboxes (see [[Software Compatibility]] for a list of all required Toolboxes) and will throw an error similar to the following if not found.  To resolve this error, the prerequisite toolboxes must be installed.
 
 ```
-2015-03-02 09:18:49	ERROR	The Statistics and Machine Learning Toolbox cannot be 
-				found and is required by this function.
+The Statistics and Machine Learning Toolbox cannot be found and is 
+required by this function.
 ```
 
 ## Undefined Function 'corr'
@@ -29,8 +31,7 @@ This application requires several MATLAB Toolboxes (see [[Software Compatibility
 In prior versions of this application, if the Statistics Toolbox was not installed, the application would fail when loading data with the following error.  To resolve this error, the Statistics Toolbox must be installed.
 
 ```
-2015-03-02 09:03:23	ERROR	Undefined function 'corr' for input arguments of type 
-				'double'.
+Undefined function 'corr' for input arguments of type 'double'.
 ```
 
 ## Application Log
