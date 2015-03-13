@@ -4,7 +4,7 @@ The following content provides information to help users troubleshoot issues wit
 
 * [Submodule Does Not Exist](#submodule-does-not-exist)
 * [Toolbox Cannot be Found](#toolbox-cannot-be-found)
-* [Undefined function 'corr'](#undefined-function-corr)
+* [Undefined Function 'corr'](#undefined-function-corr)
 * [Application Log](#application-log)
 
 ## Submodule Does Not Exist
