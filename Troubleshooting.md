@@ -12,9 +12,7 @@ The following content provides information to help users troubleshoot issues wit
 This application uses git submodules during execution.  If a submodule is not present, the application will throw an error similar to the following.  This commonly occurs if the application was installed by downloading the git archive or executing `git clone` without the `--recursive` flag.  To resolve this issue, reinstall the application according to the [[Installation and Use]] instructions.
 
 ```
-2015-03-02 09:24:59	ERROR	The CalcGamma submodule does not exist in the search path. 
-				Use  git clone --recursive or git submodule init followed 
-				by git submodule update to fetch all submodules
+The CalcGamma submodule does not exist in the search path. Use  git clone --recursive or git submodule init followed by git submodule update to fetch all submodules
 ```
 
 ## Toolbox Cannot be Found
