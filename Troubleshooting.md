@@ -1,5 +1,12 @@
 The following content provides information to help users troubleshoot issues with this application as well as known resolutions to common problems.  If you continue to experience difficulties, contact the [author](mailto:mark.w.geurts@gmail.com) or submit your question or bug to the [Issues Tracker](../issues).
 
+## Contents
+
+* [Submodule Does Not Exist](#submodule-does-not-exist)
+* [Toolbox Cannot be Found](#toolbox-cannot-be-found)
+* [Undefined function 'corr'](#undefined-function-corr)
+* [Application Log](#application-log)
+
 ## Submodule Does Not Exist
 
 This application uses git submodules during execution.  If a submodule is not present, the application will throw an error similar to the following.  This commonly occurs if the application was installed by downloading the git archive or executing `git clone` without the `--recursive` flag.  To resolve this issue, reinstall the application according to the [[Installation and Use]] instructions.
@@ -19,7 +26,7 @@ This application requires several MATLAB Toolboxes (see [[Software Compatibility
 				found and is required by this function.
 ```
 
-## Undefined function 'corr'
+## Undefined Function 'corr'
 
 In prior versions of this application, if the Statistics Toolbox was not installed, the application would fail when loading data with the following error.  To resolve this error, the Statistics Toolbox must be installed.
 
