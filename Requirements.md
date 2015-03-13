@@ -19,9 +19,10 @@ To determine which requirements apply to a given software version, trace the req
 
 | ID | A |
 |----|---|
-| Summary |  |
-| Rationale |  |
+| Summary | Evaluate MLC positioning accuracy for standard set of MLC positions |
+| Rationale | This is the primary use case for this application, where the user has measured IC Profiler data at each MLC position and would like to compare the MLC positioning accuracy (defined here as the FWHM-defined field edge of along the MLC-Y axis) to an expected value (determined from the Treatment Planning System). |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler ASCII data on a ViewRay MRIdian system |
-| Course of Events | <ol><li>The user installs the ViewRay MLC Position Check application<li>The user acquires measurement data using the SNC IC Profiler<li>The user executes the application from MATLAB<li>The user selects the location of the measured ASCII data<li>The application computes the measured and reference FWHM-defined field edges<li>The application computes the field edge differences<li>The application displays the field edge differences<li>The user repeats the analysis for the remaining heads</ol> |
+| Course of Events | <ol><li>The user installs the ViewRay MLC Position Check application<li>The user acquires measurement data using the SNC IC Profiler<li>The user executes the application from MATLAB<li>The user selects the location of the measured ASCII data<li>The application computes the measured FWHM-defined field edges for each profile provided along the primary axis<li>The application finds the the reference file that best matches each measured field<li>
+<li>The application computes the reference FWHM-defined field edges along the primary axis<li>The application computes the field edge differences<li>The application plots the front and back field edge differences for each measured profile<li>The user repeats the analysis for the remaining heads</ol> |
 | Version | 1.0.0 and forward |
