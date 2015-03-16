@@ -88,12 +88,13 @@ To determine which requirements apply to a given software version, trace the req
 | U013 | D | 3 | The interface shall include a plot selection drop down menu which includes Gamma index for each loaded dataset |
 | U014 | D | 5 | The interface shall include a table which lists the maximum Gamma index for each loaded dataset | 
 | U015 | A | 12 | The interface shall contain duplicate __Browse__, file, plot, and statistics widgets for all three heads |
-
 | U016 | E | 1 | The interface shall include a __Print Report__ button |
 | U017 | B | 4 | The interface shall include a __Clear All Data__ button | 
 
 ## Functional Requirements
 
+| ID | Case | Step | Requirement |
+|----|------|------|-------------|
 | F001 | A | 3 | If not all components of the application are present, the application shall throw an error to the user |
 | F002 | A | 7 | The application shall extract reference profiles from one or more provided reference DICOM files for comparison to measured IC Profiler profiles |
 | F003 | A | 4 | If the user does not select a file, the application will resume without error |
