@@ -1,9 +1,3 @@
-The principal features of the ViewRay MLC Position Check application have been tested between versions for a set of test suites to determine if regressions have been introduced which may effect the results. These results are summarized below, grouped by test suite. Note that pre-releases have not been included in this unit testing. 
-
-Unit testing was performed using an automated test harness developed to execute each unit test stored in `UnitTest()` and, where relevant, compare the results to pre-validated reference data.  Refer to the documentation `UnitTest()` for a description and conditions of each unit test and `UnitTestHarness()` for details on how the unit test is executed for each software version and test suite.  Each Unit Test is referenced to one or more [[Requirements]] through the [[Traceability Matrix]] using the Test ID.
-
-Unit tests developed for performance requirements are separated from functional or interface tests (even if they execute the same code) to allow the performance metric, typically time to execute, to be reported in addition to the conventional Pass/Fail test outcome.  The purpose of this, along with the cyclomatic complexity and code analyzer summary unit tests (which uniquely do not trace to a requirement) are to not only test unit test passing but to also help identify poor coding practices.  Performance tests that pass requirement but are significantly worse than prior versions of the application are further analyzed for refactoring opportunities to maintain code simplicity.
-
 ## Contents
 
 * [System Configuration](#system-configuration)
@@ -23,9 +17,9 @@ Computation times are documented based on the following system configuration and
 | Frequency | 3500 MHz |
 | Number of Cores | 4 |
 | L2 Cache (per core) | 256 KB |
-| Memory | 15.99 GB (6.82 GB available) |
+| Memory | 15.99 GB (6.53 GB available) |
 | Graphics Card | GeForce GTX 780M |
-| Graphics Memory | 4096 MB (445 MB available) |
+| Graphics Memory | 4096 MB (562 MB available) |
 | CUDA Version | 3.0 |
 | MATLAB Version | R2014b |
 
@@ -33,55 +27,76 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| AP Reference&nbsp;Data | ./reference/AP-10_PlaneDose_Vertical_Point1.dcm<br>./reference/AP-6_PlaneDose_Vertical_Point2.dcm<br>./reference/AP-2_PlaneDose_Vertical_Point3.dcm<br>./reference/AP+2_PlaneDose_Vertical_Point4.dcm<br>./reference/AP+6_PlaneDose_Vertical_Point5.dcm<br>./reference/AP+10_PlaneDose_Vertical_Point6.dcm |
+| PANC Reference&nbsp;Data | ./reference/PA-10_NOCOUCH_PlaneDose_Vertical_Point1.dcm<br>./reference/PA-6_NOCOUCH_PlaneDose_Vertical_Point2.dcm<br>./reference/PA-2_NOCOUCH_PlaneDose_Vertical_Point3.dcm<br>./reference/PA+2_NOCOUCH_PlaneDose_Vertical_Point4.dcm<br>./reference/PA+6_NOCOUCH_PlaneDose_Vertical_Point5.dcm<br>./reference/PA+10_NOCOUCH_PlaneDose_Vertical_Point6.dcm |
+| PATC Reference&nbsp;Data | ./reference/PA-10_THRUCOUCH_PlaneDose_Vertical_Point1.dcm<br>./reference/PA-6_THRUCOUCH_PlaneDose_Vertical_Point2.dcm<br>./reference/PA-2_THRUCOUCH_PlaneDose_Vertical_Point3.dcm<br>./reference/PA+2_THRUCOUCH_PlaneDose_Vertical_Point4.dcm<br>./reference/PA+6_THRUCOUCH_PlaneDose_Vertical_Point5.dcm<br>./reference/PA+10_THRUCOUCH_PlaneDose_Vertical_Point6.dcm |
 
-| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
-|----|----|----|----|----|----|
-| 1 | Application Loads Successfully | Pass | Pass | Pass | Fail |
-| 2 | Application Load Time | 2.0 sec | 1.5 sec | 1.5 sec | 1.6 sec |
-| 3 | Code Analyzer Messages | 0 | 0 | 0 | 0 |
-| 4 | Cumulative Cyclomatic Complexity | 311 | 565 | 565 | 574 |
+| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
+|----|----|----|----|----|
+| 1 | Application Loads Successfully | Pass | Pass | Pass |
+| 2 | Application Load Time | 1.9 sec | 1.5 sec | 1.6 sec |
+| 3 | Code Analyzer Messages | 0 | 0 | 0 |
+| 4 | Cumulative Cyclomatic Complexity | 311 | 565 | 574 |
+| 5 | Reference Data Loads Successfully | Pass | Pass | Pass |
+| 6 | AP Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
+| 7 | PANC Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
+| 8 | PATC Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
 
 
 ## PA (thru couch) Test Suite Results
 
 | Input Data | Value |
 |------------|-------|
+| AP Reference&nbsp;Data | ./reference/AP-10_PlaneDose_Vertical_Point1.dcm<br>./reference/AP-6_PlaneDose_Vertical_Point2.dcm<br>./reference/AP-2_PlaneDose_Vertical_Point3.dcm<br>./reference/AP+2_PlaneDose_Vertical_Point4.dcm<br>./reference/AP+6_PlaneDose_Vertical_Point5.dcm<br>./reference/AP+10_PlaneDose_Vertical_Point6.dcm |
+| PANC Reference&nbsp;Data | ./reference/PA-10_NOCOUCH_PlaneDose_Vertical_Point1.dcm<br>./reference/PA-6_NOCOUCH_PlaneDose_Vertical_Point2.dcm<br>./reference/PA-2_NOCOUCH_PlaneDose_Vertical_Point3.dcm<br>./reference/PA+2_NOCOUCH_PlaneDose_Vertical_Point4.dcm<br>./reference/PA+6_NOCOUCH_PlaneDose_Vertical_Point5.dcm<br>./reference/PA+10_NOCOUCH_PlaneDose_Vertical_Point6.dcm |
+| PATC Reference&nbsp;Data | ./reference/PA-10_THRUCOUCH_PlaneDose_Vertical_Point1.dcm<br>./reference/PA-6_THRUCOUCH_PlaneDose_Vertical_Point2.dcm<br>./reference/PA-2_THRUCOUCH_PlaneDose_Vertical_Point3.dcm<br>./reference/PA+2_THRUCOUCH_PlaneDose_Vertical_Point4.dcm<br>./reference/PA+6_THRUCOUCH_PlaneDose_Vertical_Point5.dcm<br>./reference/PA+10_THRUCOUCH_PlaneDose_Vertical_Point6.dcm |
 
-| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
-|----|----|----|----|----|----|
-| 1 | Application Loads Successfully | Pass | Pass | Pass | Fail |
-| 2 | Application Load Time | 1.9 sec | 1.5 sec | 1.6 sec | 1.6 sec |
-| 3 | Code Analyzer Messages | 0 | 0 | 0 | 0 |
-| 4 | Cumulative Cyclomatic Complexity | 311 | 565 | 565 | 574 |
+| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
+|----|----|----|----|----|
+| 1 | Application Loads Successfully | Pass | Pass | Pass |
+| 2 | Application Load Time | 1.9 sec | 1.5 sec | 1.5 sec |
+| 3 | Code Analyzer Messages | 0 | 0 | 0 |
+| 4 | Cumulative Cyclomatic Complexity | 311 | 565 | 574 |
+| 5 | Reference Data Loads Successfully | Pass | Pass | Pass |
+| 6 | AP Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
+| 7 | PANC Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
+| 8 | PATC Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
 
 
 ## PA (no couch) Test Suite Results
 
 | Input Data | Value |
 |------------|-------|
+| AP Reference&nbsp;Data | ./reference/AP-10_PlaneDose_Vertical_Point1.dcm<br>./reference/AP-6_PlaneDose_Vertical_Point2.dcm<br>./reference/AP-2_PlaneDose_Vertical_Point3.dcm<br>./reference/AP+2_PlaneDose_Vertical_Point4.dcm<br>./reference/AP+6_PlaneDose_Vertical_Point5.dcm<br>./reference/AP+10_PlaneDose_Vertical_Point6.dcm |
+| PANC Reference&nbsp;Data | ./reference/PA-10_NOCOUCH_PlaneDose_Vertical_Point1.dcm<br>./reference/PA-6_NOCOUCH_PlaneDose_Vertical_Point2.dcm<br>./reference/PA-2_NOCOUCH_PlaneDose_Vertical_Point3.dcm<br>./reference/PA+2_NOCOUCH_PlaneDose_Vertical_Point4.dcm<br>./reference/PA+6_NOCOUCH_PlaneDose_Vertical_Point5.dcm<br>./reference/PA+10_NOCOUCH_PlaneDose_Vertical_Point6.dcm |
+| PATC Reference&nbsp;Data | ./reference/PA-10_THRUCOUCH_PlaneDose_Vertical_Point1.dcm<br>./reference/PA-6_THRUCOUCH_PlaneDose_Vertical_Point2.dcm<br>./reference/PA-2_THRUCOUCH_PlaneDose_Vertical_Point3.dcm<br>./reference/PA+2_THRUCOUCH_PlaneDose_Vertical_Point4.dcm<br>./reference/PA+6_THRUCOUCH_PlaneDose_Vertical_Point5.dcm<br>./reference/PA+10_THRUCOUCH_PlaneDose_Vertical_Point6.dcm |
 
-| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
-|----|----|----|----|----|----|
-| 1 | Application Loads Successfully | Pass | Pass | Pass | Fail |
-| 2 | Application Load Time | 2.0 sec | 1.5 sec | 1.5 sec | 1.6 sec |
-| 3 | Code Analyzer Messages | 0 | 0 | 0 | 0 |
-| 4 | Cumulative Cyclomatic Complexity | 311 | 565 | 565 | 574 |
+| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
+|----|----|----|----|----|
+| 1 | Application Loads Successfully | Pass | Pass | Pass |
+| 2 | Application Load Time | 1.9 sec | 1.6 sec | 1.5 sec |
+| 3 | Code Analyzer Messages | 0 | 0 | 0 |
+| 4 | Cumulative Cyclomatic Complexity | 311 | 565 | 574 |
+| 5 | Reference Data Loads Successfully | Pass | Pass | Pass |
+| 6 | AP Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
+| 7 | PANC Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
+| 8 | PATC Reference Data within 1%/0.1 mm | N/A | Pass | Pass |
 
 
 ## Code Coverage
 
-| Function | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
-|----|----|----|----|----|
-| AnalyzeMLCProfiles | 27.5% | 45.9% | 45.9% | 48.2% |
-| AnalyzeProfilerFields |   |   |   |   |
-| BrowseCallback |   |   |   |   |
-| CalcGamma |   |   |   |   |
-| ClearCallback |   |   |   |   |
-| Event | 56.4% | 56.4% | 56.4% | 61.5% |
-| LoadProfilerDICOMReference |   | 68.8% | 68.8% | 63.4% |
-| LoadVersionInfo | 84.6% | 84.6% | 84.6% | 84.6% |
-| ParseSNCprm |   |   |   |   |
-| ParseSNCtxt |   |   |   |   |
-| PrintReport |   |   |   |   |
-| UpdateDisplay | 3.3% | 3.2% | 3.2% | 3.2% |
-| UpdateMLCStatistics |   |   |   |   |
+| Function | Version&nbsp;1.0 | Version&nbsp;1.1.1 | Version&nbsp;1.1.2 |
+|----|----|----|----|
+| AnalyzeMLCProfiles | 27.5% | 45.9% | 47.2% |
+| AnalyzeProfilerFields |   |   |   |
+| BrowseCallback |   |   |   |
+| CalcGamma |   |   |   |
+| ClearCallback |   |   |   |
+| Event | 56.4% | 61.5% | 60.0% |
+| LoadProfilerDICOMReference |   | 84.4% | 74.6% |
+| LoadVersionInfo | 84.6% | 84.6% | 84.6% |
+| ParseSNCprm |   |   |   |
+| ParseSNCtxt |   |   |   |
+| PrintReport |   |   |   |
+| UpdateDisplay | 3.3% | 3.2% | 3.2% |
+| UpdateMLCStatistics |   |   |   |
