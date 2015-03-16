@@ -117,21 +117,21 @@ To determine which requirements apply to a given software version, trace the req
 | F020 | C | 2 | The application shall plot the FWHM differences for each profile when the field width differences option is selected from the plot selection drop down menu |
 | F021 | B | 2 | The field width differences plot will display FWHM differences for each loaded dataset as different colors |
 | F022 | B | 2 | The field width differences plot will display a legend labeling each dataset |
-|  | A | 10 |  If data has not been loaded, the field width differences plot shall display nothing and resume without error
-| F023 | D | 1 | The application shall declare Gamma criteria in the opening function |
-| F024 | D | 2 | The application shall use the declared criteria to compute the Gamma index along the MLC-X axis
-| F025 | D | 3	The application shall plot the Gamma index of all profiles in the requested dataset when chosen from the plot selection drop down menu |
-| F026 | D | 3 | The Gamma comparison plot shall display the reference profile (blue), measured profile (red), and Gamma index (light blue) |
-| F027 | D | 3 | If data has not been loaded, the Gamma index profile plot shall display nothing and resume without error |
-| F028 | D | 4 | The maximum value of the  Gamma Index for all profiles in a given dataset shall be computed | 
-| F029 | E | 1 | The __Print Report__ button shall be disabled until the user loads at least one file |
-| F030 | E | 2 | The report shall include the user name determined from the system user name (whoami), or if not present, from user input |
-| F031 | E | 2 | The report shall include the current date and time |
-| F032 | E | 2 | The report shall include the application version, SNC version, collector model and serial number |
-| F033 | E | 2 | The report shall include the field edge offset plot for each head where data exists |
-| F034 | E | 2 | The report shall include the field width difference for each head where data exists | 
-| F035 | E | 2 | The report shall include the field edge and field width difference statistics for each head where data exists |
-| F036 | E | 3 | The report shall automatically be saved as a PDF file in the temporary directory and opened using the default PDF viewer application |
+| F023 | A | 10 |  If data has not been loaded, the field width differences plot shall display nothing and resume without error
+| F024 | D | 1 | The application shall declare Gamma criteria in the opening function |
+| F025 | D | 2 | The application shall use the declared criteria to compute the Gamma index along the MLC-X axis
+| F026 | D | 3 | The application shall plot the Gamma index of all profiles in the requested dataset when chosen from the plot selection drop down menu |
+| F027 | D | 3 | The Gamma comparison plot shall display the reference profile (blue), measured profile (red), and Gamma index (light blue) |
+| F028 | D | 3 | If data has not been loaded, the Gamma index profile plot shall display nothing and resume without error |
+| F029 | D | 4 | The maximum value of the  Gamma Index for all profiles in a given dataset shall be computed | 
+| F030 | E | 1 | The __Print Report__ button shall be disabled until the user loads at least one file |
+| F031 | E | 2 | The report shall include the user name determined from the system user name (whoami), or if not present, from user input |
+| F032 | E | 2 | The report shall include the current date and time |
+| F033 | E | 2 | The report shall include the application version, SNC version, collector model and serial number |
+| F034 | E | 2 | The report shall include the field edge offset plot for each head where data exists |
+| F035 | E | 2 | The report shall include the field width difference for each head where data exists | 
+| F036 | E | 2 | The report shall include the field edge and field width difference statistics for each head where data exists |
+| F037 | E | 3 | The report shall automatically be saved as a PDF file in the temporary directory and opened using the default PDF viewer application |
 
 ## Performance Requirements
 
