@@ -138,7 +138,7 @@ To determine which requirements apply to a given software version, trace the req
 | ID | Case | Step | Requirement |
 |----|------|------|-------------|
 | P001 | A | 3 | The application shall load in less than 2 seconds on modern hardware |
-| P002 | A | 6 | The application shall process provided ASCII data and return results in less than 5 seconds on modern hardware |
+| P002 | A | 6 | The application shall process provided ASCII data and return results in less than 10 seconds on modern hardware |
 | P003 | E | 2 | The application shall generate a report in less than 2 seconds on modern hardware |
 
 ## Compatibility Requirements
